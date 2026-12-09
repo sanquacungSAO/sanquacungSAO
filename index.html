@@ -657,6 +657,7 @@
     .concert-caption {
       background: linear-gradient(180deg, #fff6cc 0%, #ffd24d 55%, #d99b1e 100%);
       -webkit-background-clip: text;
+      background-clip: text;
       -webkit-text-fill-color: transparent;
       font-family: 'Playfair Display', serif;
       font-size: clamp(23px, 3.8vw, 36px);
@@ -916,6 +917,7 @@
       margin-top: 6px;
       background: linear-gradient(180deg, #fff6cc 0%, #ffd24d 55%, #d99b1e 100%);
       -webkit-background-clip: text;
+      background-clip: text;
       -webkit-text-fill-color: transparent;
       font-family: 'Playfair Display', serif;
       font-size: clamp(23px, 3.8vw, 36px);
@@ -2139,7 +2141,7 @@
 
     function focusQrInput() {
       const input = document.getElementById('qrCodeInput');
-      document.getElementById('tram-ky-uc').scrollIntoView({behavior: 'smooth', block: 'center'});
+      document.getElementById('tram-ky-uc').scrollIntoView({ behavior: 'smooth', block: 'center' });
       setTimeout(() => input.focus(), 450);
     }
 
@@ -2215,7 +2217,7 @@
         for (const p of sparks) {
           p.x += p.vx;
           p.y += p.vy;
-          if (p.y < -15) {p.y = c.height + 15; p.x = Math.random() * c.width;}
+          if (p.y < -15) { p.y = c.height + 15; p.x = Math.random() * c.width; }
 
           ctx2.save();
           ctx2.globalAlpha = p.alpha;
@@ -2401,8 +2403,8 @@
           p.y += p.vy;
           p.rot += p.vRot;
 
-          if (p.isGoldDust && p.y < -10) {p.y = c.height + 10; p.x = Math.random() * c.width;}
-          if (!p.isGoldDust && p.y > c.height + 20) {p.y = -20; p.x = Math.random() * c.width;}
+          if (p.isGoldDust && p.y < -10) { p.y = c.height + 10; p.x = Math.random() * c.width; }
+          if (!p.isGoldDust && p.y > c.height + 20) { p.y = -20; p.x = Math.random() * c.width; }
 
           ctx2.save();
           ctx2.globalAlpha = p.alpha;
@@ -2497,25 +2499,25 @@
 
     // ===== CẤU HÌNH GIẢI THƯỞNG =====
     const PRIZES_CONCERT = [
-      {label: "Vé Fanzone Concert", color: "#1b3b24", text: "#ffd966", weight: 5},
-      {label: "Voucher Sắc Việt", color: "#fff8eb", text: "#1b3b24", weight: 25},
-      {label: "Vé GA Concert", color: "#8f1616", text: "#ffffff", weight: 10},
-      {label: "Pin Sao Vàng Mạ Vàng", color: "#d4af37", text: "#14261a", weight: 15},
-      {label: "Set Quà Sắc Việt", color: "#2d5e3b", text: "#ffd966", weight: 8},
-      {label: "Chai Lăn 5ml Mới", color: "#fff8eb", text: "#1b3b24", weight: 12},
-      {label: "Túi Canvas Sắc Việt", color: "#8f1616", text: "#ffffff", weight: 10},
-      {label: "Quà May Mắn DP3", color: "#d4af37", text: "#14261a", weight: 15}
+      { label: "Vé Fanzone Concert", color: "#1b3b24", text: "#ffd966", weight: 5 },
+      { label: "Voucher Sắc Việt", color: "#fff8eb", text: "#1b3b24", weight: 25 },
+      { label: "Vé GA Concert", color: "#8f1616", text: "#ffffff", weight: 10 },
+      { label: "Pin Sao Vàng Mạ Vàng", color: "#d4af37", text: "#14261a", weight: 15 },
+      { label: "Set Quà Sắc Việt", color: "#2d5e3b", text: "#ffd966", weight: 8 },
+      { label: "Chai Lăn 5ml Mới", color: "#fff8eb", text: "#1b3b24", weight: 12 },
+      { label: "Túi Canvas Sắc Việt", color: "#8f1616", text: "#ffffff", weight: 10 },
+      { label: "Quà May Mắn DP3", color: "#d4af37", text: "#14261a", weight: 15 }
     ];
 
     const PRIZES_TET = [
-      {label: "Set Quà Tết Sắc Việt", color: "#8a1111", text: "#ffd966", weight: 8},
-      {label: "Bao Lì Xì Lộc Xuân", color: "#d4af37", text: "#2c1515", weight: 12},
-      {label: "Pin Sao Vàng Mạ Vàng", color: "#0b5d2a", text: "#ffffff", weight: 18},
-      {label: "Voucher Sắc Việt", color: "#fff8eb", text: "#8a1111", weight: 25},
-      {label: "Túi Canvas Sắc Việt", color: "#b81d1d", text: "#ffd966", weight: 12},
-      {label: "Hũ 10g Nắp Xoay 1s", color: "#fff8eb", text: "#8a1111", weight: 10},
-      {label: "Lì Xì Khai Xuân", color: "#0b5d2a", text: "#ffffff", weight: 10},
-      {label: "Chai Lăn Sắc Việt 5ml", color: "#d4af37", text: "#2c1515", weight: 5}
+      { label: "Set Quà Tết Sắc Việt", color: "#8a1111", text: "#ffd966", weight: 8 },
+      { label: "Bao Lì Xì Lộc Xuân", color: "#d4af37", text: "#2c1515", weight: 12 },
+      { label: "Pin Sao Vàng Mạ Vàng", color: "#0b5d2a", text: "#ffffff", weight: 18 },
+      { label: "Voucher Sắc Việt", color: "#fff8eb", text: "#8a1111", weight: 25 },
+      { label: "Túi Canvas Sắc Việt", color: "#b81d1d", text: "#ffd966", weight: 12 },
+      { label: "Hũ 10g Nắp Xoay 1s", color: "#fff8eb", text: "#8a1111", weight: 10 },
+      { label: "Lì Xì Khai Xuân", color: "#0b5d2a", text: "#ffffff", weight: 10 },
+      { label: "Chai Lăn Sắc Việt 5ml", color: "#d4af37", text: "#2c1515", weight: 5 }
     ];
 
     let currentPhase = 'concert';
@@ -2694,7 +2696,7 @@
 
       document.getElementById('qrCodeInput').value = '';
       document.getElementById('memoryText').value = '';
-      document.getElementById('vong-quay').scrollIntoView({behavior: 'smooth', block: 'center'});
+      document.getElementById('vong-quay').scrollIntoView({ behavior: 'smooth', block: 'center' });
     }
 
     function pickWeightedIndex(prizes) {
